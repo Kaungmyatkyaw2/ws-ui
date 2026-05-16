@@ -1,0 +1,972 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "actions": "Actions",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "yes": "Yes",
+    "no": "No",
+    "currency": "Ks",
+    "noResults": "No results.",
+    "deleteConfirm": "This action cannot be undone."
+  },
+  "nav": {
+    "overview": "Overview",
+    "revenue": "Revenue",
+    "orders": "Orders",
+    "products": "Products",
+    "categories": "Categories",
+    "customers": "Customers",
+    "banners": "Banners",
+    "paymentAccounts": "Payment Accounts",
+    "staff": "Staff",
+    "auditLog": "Audit Log",
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "overview": {
+    "title": "Overview",
+    "revenueToday": "Revenue today",
+    "revenueWeek": "This week",
+    "revenueMonth": "This month",
+    "ordersToday": "Orders today",
+    "pendingReview": "Pending review",
+    "newCustomers": "New customers",
+    "lowStock": "Low stock items",
+    "revenueTrend": "Revenue (last 30 days)",
+    "topProducts": "Top products",
+    "recentOrders": "Recent orders"
+  },
+  "orders": {
+    "title": "Orders",
+    "all": "All",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "packed": "Packed",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "rejected": "Rejected",
+    "orderId": "Order",
+    "customer": "Customer",
+    "items": "Items",
+    "total": "Total",
+    "paymentMethod": "Payment",
+    "status": "Status",
+    "createdAt": "Date",
+    "detail": {
+      "back": "Back",
+      "placedAt": "Placed {{time}}",
+      "actions": {
+        "print": "Print",
+        "copy": "Copy as text",
+        "more": "More",
+        "viewCustomer": "View customer",
+        "viewAuditLog": "View audit log",
+        "delete": "Delete order"
+      },
+      "stepper": {
+        "placed": "Placed",
+        "confirmed": "Confirmed",
+        "packed": "Packed",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "rejected": "Rejected"
+      },
+      "banner": {
+        "pending": {
+          "title": "This order is awaiting payment verification",
+          "description": "Review the screenshot below before confirming.",
+          "confirm": "Confirm payment",
+          "reject": "Reject"
+        },
+        "confirmed": {
+          "title": "Payment confirmed by {{who}} at {{time}}",
+          "description": "Prepare the items for shipping.",
+          "action": "Mark as packed"
+        },
+        "packed": {
+          "title": "Packed by {{who}} at {{time}}",
+          "description": "Hand to courier and mark as shipped.",
+          "action": "Mark as shipped"
+        },
+        "shipped": {
+          "title": "Shipped by {{who}} at {{time}}",
+          "tracking": "Tracking: {{note}}",
+          "description": "Confirm delivery once the customer receives the order.",
+          "action": "Mark as delivered"
+        },
+        "delivered": {
+          "title": "Delivered on {{date}} at {{time}}",
+          "description": "This order is complete."
+        },
+        "rejected": {
+          "title": "Rejected by {{who}} at {{time}}",
+          "reason": "Reason: {{reason}}"
+        }
+      },
+      "items": {
+        "title": "Items",
+        "deleted": "(deleted)",
+        "subtotal": "Subtotal",
+        "total": "Total",
+        "noShipping": "No shipping fee charged.",
+        "variantSize": "Size",
+        "variantLength": "Length",
+        "variantColor": "Color"
+      },
+      "payment": {
+        "title": "Payment",
+        "expectedAmount": "Expected amount",
+        "toAccount": "To account",
+        "status": "Status",
+        "unverified": "Unverified",
+        "verifiedBy": "Verified by {{who}} • {{time}}",
+        "rejected": "Rejected",
+        "viewFullscreen": "View fullscreen",
+        "fullscreenTitle": "Payment screenshot — {{orderId}}",
+        "fullscreenFooter": "Expected: {{amount}} → {{method}} {{number}} ({{account}})",
+        "openOriginal": "Open original",
+        "zoomIn": "Zoom in",
+        "zoomOut": "Zoom out",
+        "reset": "Reset",
+        "showFullNumber": "Show full number"
+      },
+      "customer": {
+        "title": "Customer",
+        "phoneCustomer": "Phone customer",
+        "googleCustomer": "Google account",
+        "appleCustomer": "Apple account",
+        "joined": "Joined {{time}}",
+        "priorOrders_one": "1 prior order",
+        "priorOrders_other": "{{count}} prior orders",
+        "lifetimeSpent": "Lifetime spent: {{amount}}",
+        "viewCustomer": "View customer",
+        "trust": {
+          "firstTime": "First-time customer",
+          "returning_one": "1 successful order",
+          "returning_other": "{{count}} successful orders",
+          "withRejections_one": "1 prior rejection",
+          "withRejections_other": "{{count}} prior rejections",
+          "allRejected": "All previous orders rejected"
+        }
+      },
+      "shipping": {
+        "title": "Shipping address",
+        "copyAddress": "Copy address",
+        "copyPhone": "Copy phone",
+        "copied": "Copied"
+      },
+      "note": {
+        "title": "Internal note",
+        "placeholder": "Add a note for the team...",
+        "helper": "Visible to all staff. Not shared with the customer.",
+        "lastUpdated": "Last updated by {{who}} • {{time}}",
+        "saving": "Saving...",
+        "saved": "Saved",
+        "error": "Could not save",
+        "retry": "Retry"
+      },
+      "timeline": {
+        "title": "Timeline",
+        "events": {
+          "created": "Order placed",
+          "confirmed": "Payment confirmed",
+          "packed": "Marked as packed",
+          "shipped": "Marked as shipped",
+          "delivered": "Marked as delivered",
+          "rejected": "Order rejected"
+        },
+        "by": "by {{who}}",
+        "tracking": "Tracking: {{note}}",
+        "reason": "Reason: {{reason}}"
+      },
+      "dialogs": {
+        "confirm": {
+          "title": "Confirm payment?",
+          "description": "You're confirming that {{amount}} was received via {{method}} to account {{number}} ({{account}}). This will move the order to Confirmed status.",
+          "submit": "Confirm payment"
+        },
+        "reject": {
+          "title": "Reject this order?",
+          "description": "Choose a reason. The customer will see this in their order history.",
+          "reasons": {
+            "amountMismatch": "Payment screenshot doesn't match amount",
+            "wrongAccount": "Payment sent to wrong account",
+            "unclear": "Payment screenshot is unclear or unreadable",
+            "unreachable": "Customer cannot be reached for confirmation",
+            "outOfStock": "Item is out of stock",
+            "addressIncomplete": "Shipping address is incomplete",
+            "other": "Other"
+          },
+          "customLabel": "Add custom note (optional)",
+          "customRequiredLabel": "Custom reason",
+          "customPlaceholder": "Describe the reason...",
+          "submit": "Reject order"
+        },
+        "packed": {
+          "title": "Mark as packed?",
+          "description": "Confirm that all items have been prepared and are ready for shipping.",
+          "submit": "Mark as packed"
+        },
+        "shipped": {
+          "title": "Mark as shipped?",
+          "description": "The order is on its way to the customer.",
+          "trackingLabel": "Tracking note (optional)",
+          "trackingPlaceholder": "e.g. Royal Express, tracking 1234XYZ",
+          "trackingHelper": "Visible in the order timeline and copy-as-text output",
+          "submit": "Mark as shipped"
+        },
+        "delivered": {
+          "title": "Mark as delivered?",
+          "description": "Confirm that the customer has received their order. This is the final status.",
+          "submit": "Mark as delivered"
+        },
+        "delete": {
+          "title": "Delete order {{orderId}}?",
+          "description": "This permanently removes the order and its records. This action cannot be undone. The customer's order history will no longer show this order.",
+          "typeToConfirm": "Type {{orderId}} to confirm",
+          "submit": "Delete"
+        }
+      },
+      "toast": {
+        "confirmed": "Payment confirmed",
+        "rejected": "Order rejected",
+        "packed": "Marked as packed",
+        "shipped": "Marked as shipped",
+        "delivered": "Marked as delivered",
+        "deleted": "Order deleted",
+        "noteSaved": "Note saved",
+        "copied": "Copied to clipboard",
+        "addressCopied": "Address copied",
+        "phoneCopied": "Phone copied",
+        "actionFailed": "Could not complete the action"
+      },
+      "notFound": {
+        "title": "Order not found",
+        "description": "It may have been deleted.",
+        "back": "Back to orders"
+      },
+      "shortcuts": {
+        "title": "Keyboard shortcuts",
+        "confirm": "Confirm payment",
+        "reject": "Reject",
+        "packed": "Mark as packed",
+        "shipped": "Mark as shipped",
+        "delivered": "Mark as delivered",
+        "print": "Print",
+        "copy": "Copy as text",
+        "close": "Close dialog"
+      },
+      "print": {
+        "header": "DAHLIA WHOLESALE",
+        "printedBy": "Printed by {{who}}",
+        "at": "At {{time}}",
+        "shipTo": "Ship to",
+        "items": "Items",
+        "internalNote": "Internal note"
+      },
+      "copyText": {
+        "order": "Order",
+        "status": "Status",
+        "customer": "Customer",
+        "shipTo": "Ship to",
+        "items": "Items",
+        "total": "Total",
+        "payment": "Payment",
+        "confirmedBy": "Confirmed by {{who}} at {{time}}",
+        "packedBy": "Packed by {{who}} at {{time}}",
+        "shippedBy": "Shipped: {{tracking}}",
+        "rejected": "Rejected: {{reason}}",
+        "delivered": "Delivered at {{time}}"
+      }
+    }
+  },
+  "products": {
+    "title": "Products",
+    "newProduct": "New product",
+    "sku": "SKU",
+    "name": "Name",
+    "category": "Category",
+    "price": "Price",
+    "stock": "Stock",
+    "active": "Active",
+    "allCategories": "All categories",
+    "noProductsFound": "No products found",
+    "tryAdjustingFilters": "Try adjusting your filters",
+    "outOfStock": "Out of stock",
+    "filters": {
+      "stock": {
+        "all": "All stock levels",
+        "inStock": "In stock (> 5)",
+        "lowStock": "Low stock (1-5)",
+        "outOfStock": "Out of stock (0)"
+      },
+      "active": {
+        "all": "All statuses",
+        "active": "Active/Visible",
+        "disabled": "Hidden/Disabled"
+      }
+    },
+    "featured": "Featured",
+    "new": "New",
+    "images": "Images",
+    "descriptionEn": "Description (English)",
+    "descriptionMy": "Description (Burmese)",
+    "nameEn": "Name (English)",
+    "nameMy": "Name (Burmese)",
+    "compareAtPrice": "Compare-at price",
+    "uploadImages": "Upload images",
+    "primaryImage": "Primary",
+    "lowStockWarning": "Low stock",
+    "form": {
+      "newTitle": "New product",
+      "editTitle": "Edit product",
+      "lastUpdated": "Last updated {{time}}",
+      "readOnlyBanner": "Read-only — contact your owner to edit products.",
+      "draftBanner": "We saved your changes from {{time}} ago.",
+      "restoreDraft": "Restore draft",
+      "discardDraft": "Discard",
+      "save": "Save",
+      "saveChanges": "Save changes",
+      "saveAndAdd": "Save and add another",
+      "saveAndView": "Save and view",
+      "saveAsInactive": "Save as inactive",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "duplicate": "Duplicate",
+      "duplicateAsNew": "Duplicate as new",
+      "viewInApp": "View in mobile app preview",
+      "comingSoon": "Coming soon",
+      "more": "More",
+      "saving": "Saving…",
+      "savedAgo": "Draft saved {{seconds}}s ago",
+      "savedNow": "All changes saved",
+      "sections": {
+        "basicInfo": "Basic info",
+        "basicInfoHelper": "What customers see first",
+        "pricing": "Pricing",
+        "pricingHelper": "All prices in MMK. Compare-at price is optional.",
+        "inventory": "Inventory",
+        "inventoryHelper": "Set total stock or per-variant stock below",
+        "images": "Images",
+        "imagesHelper": "Up to 10 images. First image is the primary.",
+        "description": "Description",
+        "descriptionHelper": "Shown on the product detail page. Both languages required.",
+        "variants": "Variants",
+        "variantsHelper": "Use variants when the same product comes in different sizes, lengths, or colors",
+        "dangerZone": "Danger zone",
+        "dangerZoneHelper": "These actions cannot be undone",
+        "status": "Status",
+        "organization": "Organization",
+        "quickActions": "Quick actions"
+      },
+      "fields": {
+        "nameEn": "Name (English)",
+        "nameMy": "Name (Burmese)",
+        "nameMyHelper": "Enter the name as it will appear in the mobile app",
+        "sku": "SKU",
+        "skuAutoGenerate": "Auto-generate",
+        "category": "Category",
+        "price": "Price",
+        "priceWithVariantsHelper": "This is the default price. Set per-variant prices to override.",
+        "compareAtPrice": "Compare-at price",
+        "compareAtHelper": "Shown struck-through to indicate a discount",
+        "stock": "Stock",
+        "stockHelper": "Number of units available for sale",
+        "stockWithVariants": "Stock is managed per variant",
+        "totalStock": "Total stock: {{total}} (across {{n}} variants)",
+        "lowStockThreshold": "Low-stock threshold",
+        "lowStockHelper": "Show low-stock warning when stock falls below this",
+        "trackInventory": "Track inventory",
+        "trackInventoryOff": "Inventory is not tracked. Product is always purchasable.",
+        "active": "Active",
+        "activeHelper": "Hidden products don't appear in the mobile app",
+        "featured": "Featured",
+        "featuredHelper": "Show on home screen Featured row",
+        "isNew": "New",
+        "isNewHelper": "Show 'New' badge in app",
+        "createdAt": "Created",
+        "updatedAt": "Last updated",
+        "productId": "Product ID",
+        "descriptionEn": "Description (English)",
+        "descriptionMy": "Description (Burmese)",
+        "descriptionFormatting": "You can use line breaks. Markdown is not supported.",
+        "sameDescription": "Same description for both?",
+        "copyEnToMy": "Copy English to Burmese",
+        "copyMyToEn": "Copy Burmese to English",
+        "charCount": "{{count}} / {{max}}"
+      },
+      "images": {
+        "dropHere": "Drop images here or click to browse",
+        "addMore": "Add more",
+        "primary": "Primary",
+        "setPrimary": "Set as primary",
+        "remove": "Remove",
+        "undo": "Undo",
+        "removed": "Image removed",
+        "primaryUpdated": "Primary image updated",
+        "emptyTitle": "Add product images",
+        "emptyDesc": "Drag and drop, or click to browse. Up to 10 images.",
+        "emptyHint": "First image becomes the primary thumbnail.",
+        "rejectedTooLarge": "{{name}}: too large (max 10MB)",
+        "rejectedFormat": "{{name}}: unsupported format",
+        "maxReached": "Maximum 10 images"
+      },
+      "variants": {
+        "hasVariants": "Has variants",
+        "count": "{{count}} variants",
+        "attributes": "Attributes",
+        "attributesHelper": "What's different between variants?",
+        "addAttribute": "Add attribute",
+        "suggestedAttributes": "Common attributes",
+        "customAttribute": "Custom name",
+        "customPlaceholder": "Type custom name…",
+        "removeAttributeTitle": "Remove '{{name}}' from {{n}} variants?",
+        "removeAttributeDesc": "Existing values will be lost.",
+        "addVariant": "Add variant",
+        "generateFromAttributes": "Generate from attributes",
+        "generate": {
+          "title": "Generate variants",
+          "description": "Enter possible values for each attribute. Comma or Enter to add.",
+          "preview": "This will create {{n}} variants ({{formula}})",
+          "replaceTitle": "Replace existing variants?",
+          "replaceDesc": "You have {{n}} existing variants.",
+          "replace": "Replace",
+          "append": "Append",
+          "generate": "Generate"
+        },
+        "columns": {
+          "sku": "SKU",
+          "price": "Price",
+          "stock": "Stock",
+          "image": "Image",
+          "active": "Active"
+        },
+        "imagePicker": {
+          "primary": "Primary image",
+          "useImage": "Image #{{n}}"
+        },
+        "duplicate": "Duplicate variant",
+        "delete": "Delete variant",
+        "minRequired": "Add at least one variant",
+        "minAttributeRequired": "Add at least one attribute"
+      },
+      "deleteDialog": {
+        "title": "Delete this product?",
+        "description": "This will permanently remove '{{name}}' and all its variants. Existing orders are not affected.",
+        "typeToConfirm": "Type {{name}} to confirm",
+        "button": "Delete"
+      },
+      "notFound": {
+        "title": "Product not found",
+        "description": "It may have been deleted.",
+        "back": "Back to products"
+      },
+      "shortcuts": {
+        "title": "Keyboard shortcuts",
+        "save": "Save",
+        "saveAndAdd": "Save and add another",
+        "duplicate": "Duplicate",
+        "close": "Close dialog"
+      },
+      "toast": {
+        "created": "Product created",
+        "createdAndAdding": "Product created. Adding another in {{category}}.",
+        "saved": "Changes saved",
+        "deleted": "Product deleted",
+        "duplicated": "Product duplicated",
+        "saveFailed": "Could not save",
+        "deleteFailed": "Could not delete"
+      },
+      "validation": {
+        "required": "Required",
+        "skuFormat": "Use uppercase letters, numbers, hyphens, or underscores",
+        "skuTaken": "This SKU is already in use",
+        "compareAtTooLow": "Compare-at price must be greater than price",
+        "imagesMin": "At least one image required",
+        "imagesMax": "Maximum 10 images",
+        "descriptionMax": "Maximum {{max}} characters",
+        "variantSkuTaken": "SKU must be unique within this product"
+      }
+    }
+  },
+  "categories": {
+    "title": "Categories",
+    "description": "Manage product categories shown in the mobile app",
+    "newCategory": "New category",
+    "editCategory": "Edit category",
+    "image": "Image",
+    "name": "Name",
+    "nameEn": "Name (English)",
+    "nameMy": "Name (Burmese)",
+    "slug": "Slug",
+    "slugHelper": "Used in URLs and APIs",
+    "products": "Products",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "activeHelper": "Hidden categories don't appear in the mobile app.",
+    "sortOrder": "Order",
+    "delete": {
+      "title": "Delete category?",
+      "description": "This will permanently delete '{{name}}'. {{count}} product(s) currently in this category will become uncategorized.",
+      "warningWithProducts": "This category has products. Reassign them first or they will be hidden from the mobile app."
+    },
+    "empty": {
+      "title": "No categories yet",
+      "description": "Create your first category to organize products."
+    },
+    "toast": {
+      "created": "Category created",
+      "updated": "Category updated",
+      "deleted": "Category deleted",
+      "reordered": "Order saved",
+      "reorderFailed": "Could not save new order"
+    },
+    "validation": {
+      "slugFormat": "Use lowercase letters, numbers, hyphens, or underscores only",
+      "slugTaken": "This slug is already in use",
+      "imageRequired": "Please upload an image"
+    }
+  },
+  "customers": {
+    "title": "Customers",
+    "description": "View customers and their order history",
+    "searchPlaceholder": "Search by name, phone, email",
+    "status": "Status",
+    "active": "Active",
+    "blocked": "Blocked",
+    "authProvider": "Auth",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "phone": "Phone"
+    },
+    "columns": {
+      "customer": "Customer",
+      "totalOrders": "Orders",
+      "totalSpent": "Spent",
+      "lastOrder": "Last order",
+      "joined": "Joined",
+      "status": "Status"
+    },
+    "actions": {
+      "view": "View",
+      "block": "Block",
+      "unblock": "Unblock"
+    },
+    "block": {
+      "blockTitle": "Block this customer?",
+      "blockDescription": "{{name}} will not be able to place new orders or log in. Existing orders are not affected.",
+      "unblockTitle": "Unblock this customer?",
+      "unblockDescription": "{{name}} will be able to place orders and log in again.",
+      "blockButton": "Block",
+      "unblockButton": "Unblock",
+      "blockedToast": "Customer blocked",
+      "unblockedToast": "Customer unblocked"
+    },
+    "empty": {
+      "title": "No customers yet",
+      "description": "Customers will appear here after they sign up in the mobile app."
+    },
+    "noResults": {
+      "title": "No customers found",
+      "description": "Try a different search term or clear filters."
+    },
+    "detail": {
+      "tabsOrders": "Orders",
+      "tabsProfile": "Profile",
+      "contact": "Contact",
+      "account": "Account",
+      "allTime": "all time",
+      "perOrder": "per order",
+      "averageOrder": "Average order",
+      "memberSince": "Member since",
+      "joined": "Joined {{time}}",
+      "customerId": "Customer ID",
+      "noOrders": "No orders yet",
+      "notFound": {
+        "title": "Customer not found",
+        "description": "This customer may have been deleted.",
+        "back": "Back to customers"
+      }
+    }
+  },
+  "banners": {
+    "title": "Banners",
+    "description": "Manage the home screen carousel in the mobile app. Banners appear in the order shown.",
+    "newBanner": "New banner",
+    "editBanner": "Edit banner",
+    "untitled": "Untitled",
+    "fields": {
+      "image": "Image",
+      "imageHelper": "Recommended 1600 × 900 (16:9)",
+      "titleEn": "Title (English)",
+      "titleMy": "Title (Burmese)",
+      "linkType": "Link target",
+      "linkTypeHelper": "What happens when a customer taps the banner",
+      "linkNone": "No link",
+      "linkNoneHelper": "Decorative only",
+      "linkCategory": "Category",
+      "linkProduct": "Product",
+      "linkTarget": "Target",
+      "selectCategory": "Select a category",
+      "selectProduct": "Search for a product",
+      "active": "Active",
+      "activeHelper": "Hidden banners don't appear in the mobile app"
+    },
+    "card": {
+      "noLink": "No link",
+      "category": "Category",
+      "product": "Product",
+      "inactive": "Inactive"
+    },
+    "delete": {
+      "title": "Delete banner?",
+      "description": "This banner will be removed from the mobile app immediately.",
+      "button": "Delete"
+    },
+    "empty": {
+      "title": "No banners yet",
+      "description": "Add your first banner to feature on the mobile app's home screen.",
+      "titleReadOnly": "No banners"
+    },
+    "toast": {
+      "created": "Banner created",
+      "updated": "Banner updated",
+      "deleted": "Banner deleted",
+      "reordered": "Order saved",
+      "reorderFailed": "Could not save new order",
+      "tooManyActive": "You have {{count}} active banners. Mobile app shows up to 5 at a time."
+    },
+    "validation": {
+      "imageRequired": "Please upload an image",
+      "targetRequired": "Please select a target"
+    }
+  },
+  "payment": {
+    "title": "Payment Accounts",
+    "description": "Manage the payment accounts customers see at checkout. Changes apply immediately to the mobile app.",
+    "warning": "Changes here are visible to all customers. Verify the number carefully before saving.",
+    "providers": {
+      "kpay": "KPay",
+      "kbz_pay": "KBZ Pay",
+      "wave_pay": "Wave Pay"
+    },
+    "fields": {
+      "number": "Account number",
+      "accountName": "Account name",
+      "active": "Active",
+      "activeHelper": "Hidden accounts won't appear at checkout",
+      "lastUpdated": "Last updated"
+    },
+    "card": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "inactiveWarning": "Inactive accounts are hidden from customers at checkout.",
+      "edit": "Edit",
+      "copyNumber": "Copy number",
+      "copied": "Copied"
+    },
+    "dialog": {
+      "title": "Edit {{name}}",
+      "description": "Customers will see these details at checkout.",
+      "continue": "Continue",
+      "back": "Back",
+      "confirm": "Confirm change",
+      "save": "Save",
+      "confirmTitle": "Confirm number change",
+      "confirmDescription": "You're about to update {{name}} account number.",
+      "old": "Old",
+      "new": "New"
+    },
+    "validation": {
+      "numberFormat": "Number must be 11 digits and start with 09",
+      "accountNameRequired": "Account name is required"
+    },
+    "toast": {
+      "updated": "{{name}} updated"
+    },
+    "activity": {
+      "title": "Recent changes",
+      "empty": "No changes yet"
+    }
+  },
+  "staff": {
+    "title": "Staff",
+    "description": "Manage who can access this dashboard.",
+    "addStaff": "Add staff",
+    "editStaff": "Edit staff",
+    "you": "You",
+    "searchPlaceholder": "Search by name, email, or phone",
+    "role": "Role",
+    "status": "Status",
+    "active": "Active",
+    "disabled": "Disabled",
+    "roles": {
+      "owner": "Owner",
+      "manager": "Manager",
+      "staff": "Staff",
+      "ownerDesc": "Full access including staff and payment accounts. Can do everything.",
+      "managerDesc": "Manages products, orders, customers, banners. Cannot manage staff or payment accounts.",
+      "staffDesc": "Views products and customers. Handles orders. Cannot edit catalog or admin."
+    },
+    "columns": {
+      "staff": "Staff",
+      "phone": "Phone",
+      "role": "Role",
+      "status": "Status",
+      "lastLogin": "Last login",
+      "created": "Created",
+      "never": "Never"
+    },
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "emailHelper": "Email cannot be changed",
+      "phone": "Phone",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "newPassword": "New password",
+      "generatePassword": "Generate password",
+      "passwordReqs": {
+        "title": "Password must:",
+        "length": "Be at least 8 characters",
+        "letter": "Contain a letter",
+        "number": "Contain a number"
+      }
+    },
+    "actions": {
+      "edit": "Edit",
+      "resetPassword": "Reset password",
+      "disable": "Disable",
+      "enable": "Enable",
+      "delete": "Delete"
+    },
+    "guards": {
+      "selfDelete": "You can't delete your own account.",
+      "selfDisable": "You can't disable your own account.",
+      "lastOwnerDemote": "At least one owner is required.",
+      "lastOwnerDisable": "At least one active owner is required."
+    },
+    "disable": {
+      "title": "Disable {{name}}'s account?",
+      "description": "{{name}} will not be able to sign in until the account is enabled again."
+    },
+    "enable": {
+      "title": "Enable {{name}}'s account?",
+      "description": "{{name}} will be able to sign in with their existing password."
+    },
+    "delete": {
+      "title": "Delete {{name}}'s account?",
+      "description": "This permanently removes {{name}}'s access to the dashboard. Audit log entries created by this user will remain.",
+      "typeToConfirm": "Type {{name}} to confirm",
+      "button": "Delete"
+    },
+    "resetPasswordDialog": {
+      "title": "Reset password for {{name}}",
+      "description": "Set a new password. The user will need this to sign in next time.",
+      "submit": "Reset password",
+      "successDescription": "New password: {{password}}"
+    },
+    "toast": {
+      "created": "Staff added",
+      "updated": "Staff updated",
+      "deleted": "Staff deleted",
+      "passwordReset": "Password reset for {{name}}",
+      "disabled": "{{name}} disabled",
+      "enabled": "{{name}} enabled"
+    },
+    "empty": {
+      "title": "No staff yet",
+      "description": "Add staff to give them dashboard access."
+    },
+    "noResults": {
+      "title": "No staff found",
+      "description": "Try a different search or clear filters."
+    },
+    "validation": {
+      "emailTaken": "This email is already in use",
+      "passwordsDoNotMatch": "Passwords don't match",
+      "passwordTooShort": "At least 8 characters",
+      "passwordNeedsLetter": "Must contain a letter",
+      "passwordNeedsNumber": "Must contain a number"
+    }
+  },
+  "audit": {
+    "title": "Audit Log",
+    "description": "Every action taken in the dashboard. Read-only.",
+    "exportCsv": "Export CSV",
+    "who": "Staff",
+    "action": "Action",
+    "entity": "Entity",
+    "when": "When",
+    "details": "Details",
+    "filters": {
+      "dateRange": "Date range",
+      "staff": "Staff",
+      "entity": "Entity",
+      "action": "Action",
+      "clearAll": "Clear filters",
+      "presets": {
+        "today": "Today",
+        "yesterday": "Yesterday",
+        "last7": "Last 7 days",
+        "last30": "Last 30 days",
+        "thisMonth": "This month",
+        "lastMonth": "Last month",
+        "custom": "Custom"
+      }
+    },
+    "entities": {
+      "order": "Order",
+      "product": "Product",
+      "category": "Category",
+      "customer": "Customer",
+      "banner": "Banner",
+      "payment": "Payment",
+      "staff": "Staff",
+      "deletedSuffix": "(deleted)"
+    },
+    "actions": {
+      "order.created": "Placed order",
+      "order.confirmed": "Confirmed order",
+      "order.rejected": "Rejected order",
+      "order.delivered": "Marked order delivered",
+      "order.deleted": "Deleted order",
+      "product.created": "Created product",
+      "product.updated": "Updated product",
+      "product.deleted": "Deleted product",
+      "product.bulk_updated": "Bulk updated products",
+      "category.created": "Created category",
+      "category.updated": "Updated category",
+      "category.deleted": "Deleted category",
+      "category.reordered": "Reordered categories",
+      "customer.blocked": "Blocked customer",
+      "customer.unblocked": "Unblocked customer",
+      "banner.created": "Created banner",
+      "banner.updated": "Updated banner",
+      "banner.deleted": "Deleted banner",
+      "banner.reordered": "Reordered banners",
+      "payment.updated": "Updated payment account",
+      "staff.created": "Added staff",
+      "staff.role_changed": "Changed staff role",
+      "staff.disabled": "Disabled staff",
+      "staff.enabled": "Enabled staff",
+      "staff.password_reset": "Reset staff password",
+      "staff.deleted": "Deleted staff",
+      "settings.profile_updated": "Updated profile",
+      "settings.password_changed": "Changed password"
+    },
+    "empty": {
+      "title": "No activity yet",
+      "description": "Actions taken in the dashboard will appear here."
+    },
+    "noResults": {
+      "title": "No entries match",
+      "description": "Try different filters."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your profile, password, and preferences",
+    "tabs": {
+      "profile": "Profile",
+      "password": "Password",
+      "preferences": "Preferences"
+    },
+    "profile": {
+      "avatar": "Avatar",
+      "changeAvatar": "Change avatar",
+      "avatarComingSoon": "Avatar uploads coming soon",
+      "fields": {
+        "name": "Full name",
+        "email": "Email",
+        "emailHelper": "Email cannot be changed. Contact your owner if needed.",
+        "phone": "Phone",
+        "role": "Role",
+        "roleHelper": "Role is managed by your owner.",
+        "memberSince": "Member since"
+      },
+      "save": "Save changes",
+      "cancel": "Cancel",
+      "toast": {
+        "updated": "Profile updated"
+      },
+      "validation": {
+        "nameRequired": "Name is required",
+        "nameMin": "At least 2 characters",
+        "phoneFormat": "Please enter a valid Myanmar phone number"
+      }
+    },
+    "password": {
+      "title": "Change password",
+      "description": "Choose a strong password you don't use elsewhere.",
+      "fields": {
+        "current": "Current password",
+        "new": "New password",
+        "confirm": "Confirm new password"
+      },
+      "requirements": {
+        "title": "Password must:",
+        "length": "Be at least 8 characters",
+        "letter": "Contain a letter",
+        "number": "Contain a number",
+        "different": "Be different from current password"
+      },
+      "submit": "Update password",
+      "successInline": "Password changed",
+      "toast": {
+        "updated": "Password updated",
+        "wrongCurrent": "Current password is incorrect"
+      },
+      "validation": {
+        "tooShort": "At least 8 characters",
+        "needsLetter": "Must contain a letter",
+        "needsNumber": "Must contain a number",
+        "dontMatch": "Passwords don't match",
+        "sameAsCurrent": "New password must be different from current"
+      }
+    },
+    "preferences": {
+      "language": {
+        "title": "Language",
+        "description": "Affects only your dashboard. The mobile app has its own language setting per customer.",
+        "english": "English",
+        "burmese": "မြန်မာ",
+        "changedToast": "Language changed"
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Browser notifications when new orders arrive.",
+        "newOrder": "New order notifications",
+        "sound": "Sound on new order",
+        "comingSoon": "Coming soon"
+      },
+      "signOut": {
+        "title": "Sign out",
+        "description": "Sign out of this dashboard. You'll need to log in again to come back.",
+        "button": "Sign out",
+        "confirmTitle": "Sign out?",
+        "confirmDescription": "You'll need to log in again to access the dashboard.",
+        "confirmButton": "Sign out"
+      }
+    }
+  },
+  "auth": {
+    "login": "Log in",
+    "email": "Email",
+    "password": "Password",
+    "loginSubtitle": "Sign in to manage Dahlia",
+    "invalidCredentials": "Invalid email or password"
+  }
+}
